@@ -1,0 +1,9 @@
+| *Subfunctions*         | *Concept 1*            | *Concept 2*             | *Concept 3*          | *Concept 4*             | *Concept 5*          | *Concept 6*            |
+|--------------------------|---------------------------|----------------------------|--------------------------|----------------------------|--------------------------|----------------------------|
+| Sensing and feedback     | Color sensors             | Color sensors              | Color Sensors            | Voltage sensor             | colour sensors           | Ultrasonic sensor         |
+| Doodling                 | Pen holder mechanism      | Stepper motor mechanism    | Pen Actuator             | Servo motor mechanism      | stepper motor            | Servo motor               |
+| Indications              | LED indicators            | Display indicators         | Display indicators       | LED indicators             | Display indicators       | LED indicator             |
+| Display                  | TFT Display               | LCD screen                 | TFT Display              | LCD screen                 | OLED Display             | LCD screen                |
+| Power supply             | Battery                   | DC power adapter           | DC power adapter         | Solar panel                | DC power adapter         | Battery                   |
+| Motion and Locomotion    | Wheels                    | Gears                      | Linear Rails             | Belt                       | Gears                    | Wheels                    |
+| Connectivity             | ESP32 Microcontroller     | ESP 32 microcontroller     | ESP 32 microcontroller   | ESP32 microcontroller      | ESP32 microco            | ESP32 microcontroller     |
