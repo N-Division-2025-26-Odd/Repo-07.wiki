@@ -2,7 +2,7 @@
 
 This project aims to develop an **ESP32-controlled doodling robot** that uses **stepper motors**, **linear motion mechanisms**, and **G-code-based control** to automatically draw images and patterns on paper with high **precision** and **repeatability**.
 
- ## QUESTION AND ANSWER
+ ## 1.1 QUESTION AND ANSWER
 
 | Sl. No | Question | Answer |
 |--------|----------|--------|
@@ -25,3 +25,14 @@ This project aims to develop an **ESP32-controlled doodling robot** that uses **
 | 28 | How will it measure distance? | Using ultrasonic sensors |
 | 29 | Will it be stable while making drawings? | Yes, the design will ensure stability during operation |
 | 30 | How will it control the pen’s up and down movement? | Motor is used that lifts and presses the pen based on coding output |
+
+## 1.2 Basic Survey and Requirements  
+**Table 2: Observation from a Literature Survey**
+
+| Sl. No | Observation from Survey        | Requirements                                                        |
+|--------|--------------------------------|----------------------------------------------------------------------|
+| 1      | Weight of Machine              | It should be lightweight and easy to carry                          |
+| 2      | Number of operations           | The machine should work fine for at least 8–10 operations continuously |
+| 3      | Cost                           | The machine should be built with a minimum budget                   |
+| 4      | Number of drawings per minute  | The machine should draw at least 2–3 patterns per minute            |
+| 5      | Materials to be used           | Materials used must be non-toxic, durable, and lightweight          |
