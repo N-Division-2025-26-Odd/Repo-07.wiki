@@ -17,5 +17,7 @@
 <b>Concept design 6 <b>
 <img width="295" height="179" alt="image" src="https://github.com/user-attachments/assets/9060f40f-d87a-4e9e-8528-836fd827b6d8" />
 
+<img width="276" height="123" alt="image" src="https://github.com/user-attachments/assets/db98c3ae-72de-4188-aee4-cfb450b5f57b" />
+<img width="773" height="170" alt="image" src="https://github.com/user-attachments/assets/9a3bac83-e02f-4a49-9732-f8ce86c05d3b" />
 
 
