@@ -3,7 +3,7 @@
 
 justification for material used
 
-1️⃣ Foam Boards (EPS)
+1️⃣ ______Foam Boards (EPS)______
 
 Purpose: Used as base/support for lightweight structures or prototypes.
 
@@ -19,7 +19,7 @@ Insulating property: Useful if prototype needs vibration/heat isolation.
 
 Drawback: Not biodegradable (can be replaced with cardboard/plywood if sustainability is priority).
 
-2️⃣ Nylon Rods (3 mm & 6 mm)
+2️⃣ ______Nylon Rods (3 mm & 6 mm)______
 
 Purpose: Structural supports, mechanical linkages, or connecting rods.
 
@@ -35,7 +35,7 @@ Low to moderate embodied energy: ~92,000 MJ/m³ (higher than foam, but good mech
 
 Drawback: Non-biodegradable; alternative can be bamboo or wood if eco-friendliness is needed.
 
-3️⃣ NEMA 17 Stepper Motors
+3️⃣ ______NEMA 17 Stepper Motors______
 
 Purpose: Actuators to move mechanical parts precisely.
 
@@ -53,7 +53,7 @@ Embodied energy: 2.73 × 10⁵ MJ/m³, high due to steel, copper, and plastic, b
 
 Drawback: Heavy and high embodied energy, but unavoidable for actuation.
 
-4️⃣ Servo Motors
+4️⃣ ______Servo Motors______
 
 Purpose: Fine motion control where rotation needs to be limited or faster than a stepper motor.
 
