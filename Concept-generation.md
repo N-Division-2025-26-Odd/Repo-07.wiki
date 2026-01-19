@@ -18,7 +18,6 @@
 <img width="534" height="411" alt="Screenshot 2025-12-10 115155" src="https://github.com/user-attachments/assets/52684cac-f30b-4cab-acbb-438d3a53abfb" />
 
 <b>Concept 3<b>
-<img width="532" height="386" alt="Screenshot 2025-12-10 115225" src="https://github.com/user-attachments/assets/2a03f208-429d-4f31-94ff-71eb85cf698f" />
 
 <b>Concept 4<b>
 <img width="763" height="527" alt="Screenshot 2025-12-10 115244" src="https://github.com/user-attachments/assets/2d424619-8d9c-495d-a0e0-46d710b5769a" />
