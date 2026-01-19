@@ -19,5 +19,14 @@ ____2D parts____
 
 <img width="626" height="411" alt="Screenshot 2026-01-05 211444" src="https://github.com/user-attachments/assets/9088ff1d-7c68-42ac-bdb3-b0426687f58c" />
 
-_____3D modelling_____
+___________3D modelling___________
+ 
+
+<img width="540" height="1170" alt="image" src="https://github.com/user-attachments/assets/ede0d1af-9214-4e3f-85be-d1c8406471a0" />
+
+
+<img width="540" height="1170" alt="image" src="https://github.com/user-attachments/assets/7274f597-9485-434e-ab87-470fd0c1b580" />
+
+
+<img width="540" height="1170" alt="image" src="https://github.com/user-attachments/assets/b88b5d0c-e23c-47a5-8aae-6f41c7e78756" />
 
