@@ -37,3 +37,8 @@ ___________3D modelling___________
 
 <img width="540" height="257" alt="image" src="https://github.com/user-attachments/assets/e6b89fb0-7a44-4379-adc2-5b50b3498603" />
 
+**____Circuit diagram____**
+
+
+<img width="937" height="722" alt="Screenshot 2026-01-19 223242" src="https://github.com/user-attachments/assets/731992ae-1e8a-4c22-947b-73bb3f8eca07" />
+
