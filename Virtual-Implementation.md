@@ -21,12 +21,19 @@ ____2D parts____
 
 ___________3D modelling___________
  
-
-<img width="540" height="1170" alt="image" src="https://github.com/user-attachments/assets/ede0d1af-9214-4e3f-85be-d1c8406471a0" />
-
-
-<img width="540" height="1170" alt="image" src="https://github.com/user-attachments/assets/7274f597-9485-434e-ab87-470fd0c1b580" />
+**_____Top view_____**
 
 
-<img width="540" height="1170" alt="image" src="https://github.com/user-attachments/assets/b88b5d0c-e23c-47a5-8aae-6f41c7e78756" />
+<img width="540" height="254" alt="image" src="https://github.com/user-attachments/assets/244844a8-cd64-4a71-9364-3e224a7a6336" />
+
+
+**______Isometric view______**
+
+
+<img width="540" height="258" alt="image" src="https://github.com/user-attachments/assets/35e26627-1b67-4294-8291-e71e2d460a6b" />
+
+**_____Front view_____**
+
+
+<img width="540" height="257" alt="image" src="https://github.com/user-attachments/assets/e6b89fb0-7a44-4379-adc2-5b50b3498603" />
 
